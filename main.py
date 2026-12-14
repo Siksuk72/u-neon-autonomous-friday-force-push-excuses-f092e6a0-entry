@@ -39,3 +39,6 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
+
+# Craft note: reread the lines and kept the Friday force-push framing —
+# the humor holds because every excuse treats a risky deploy as pure confidence.
